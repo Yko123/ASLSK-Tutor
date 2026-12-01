@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scope ASLSK Tutor shell resets at zero-specificity (:where) so Tailwind utilities win */
+:where(.aslsk-tutor-shell) {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+:where(.aslsk-tutor-shell) h1,
+:where(.aslsk-tutor-shell) h2,
+:where(.aslsk-tutor-shell) h3 {
+  font-family: "Inter", system-ui, sans-serif;
+  letter-spacing: normal;
+  line-height: 1.35;
+}
+
+.aslsk-tutor-shell .workspace.section {
+  padding-block: 16px 32px;
+  padding-inline: 0;
+}
+
+/* Custom scrollbars for wargame tactical feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1e23;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #36414e;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e69500;
+}
+
+/* Tactical wargame mapboard styling */
+.hex-pattern {
+  background-color: #12161b;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(35, 45, 55, 0.4) 0%, rgba(15, 18, 22, 0.8) 100%);
+}
